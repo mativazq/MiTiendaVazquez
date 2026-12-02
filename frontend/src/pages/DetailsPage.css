@@ -1,0 +1,34 @@
+.detalle-container {
+  padding: 1.5rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  background-color: #fff;
+  max-width: 600px;
+}
+
+.detalle-title {
+  margin-top: 0;
+  color: #2d3748;
+}
+
+.detalle-price {
+  font-size: 1.2rem;
+  color: #2b6cb0;
+  font-weight: bold;
+}
+
+.detalle-divider {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+.detalle-back-link {
+  color: #3182ce;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.detalle-back-link:hover {
+  text-decoration: underline;
+}

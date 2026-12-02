@@ -1,0 +1,25 @@
+.app-header {
+  padding: 1rem 2rem;
+  background-color: #2d3748;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.app-nav {
+  margin-top: 0.5rem;
+}
+
+.app-nav-link {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.app-main {
+  padding: 0 2rem;
+}

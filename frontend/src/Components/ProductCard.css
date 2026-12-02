@@ -1,0 +1,39 @@
+.card {
+  border: 1px solid #ddd;
+  padding: 1.2rem;
+  border-radius: 8px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #1a202c;
+}
+
+.card-price {
+  font-weight: bold;
+  color: #2b6cb0;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.card-description {
+  color: #4a5568;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.card-link {
+  color: #3182ce;
+  font-weight: bold;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
